@@ -7,7 +7,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Seeking%20Summer%202027%20software%20internship%20(Calgary%20%2F%20Riyadh)-2EA44F?style=flat-square" alt="Seeking Summer 2027 software internship (Calgary / Riyadh)"/>
-  <a href="https://www.linkedin.com/in/abdulrahman-hamid-38b5a7347"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/abdulrehman-hamid-38b5a7347"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 <br/>
@@ -68,4 +68,4 @@ I built this full stack system during an internship, where it ran in production.
 
 <br/>
 
-<p align="center">📫 The best way to reach me is <a href="https://www.linkedin.com/in/abdulrahman-hamid-38b5a7347">LinkedIn</a>.</p>
+<p align="center">📫 The best way to reach me is <a href="https://www.linkedin.com/in/abdulrehman-hamid-38b5a7347">LinkedIn</a>.</p>
